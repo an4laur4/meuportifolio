@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap');
+
+
+.h1Primeiro {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 3.2rem;
+    font-weight: 546;
+    color: #553f24;
+    margin: 100px 0 1px;
+    /* margin: 89px 99px; */
+    margin-left: 142px;
+    letter-spacing: 4px;
+    
+}
+   
+.h1Segundo {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 3.2rem;
+    font-weight: 546;
+    color: #553f24;
+    margin: 1px 9rem 80px;
+    /* margin: 89px 8px; */
+    margin-left: 176px;
+    letter-spacing: 4px;
+}
+
+.imagens {
+    position: relative;
+    height: 400px;
+}
+ 
+.imagens > .minhaFoto {
+    position: absolute; 
+    right: 80px;
+    bottom: 65px;
+    width: 23vw;
+    border-radius: 41%;
+
+
+}  
+ 
+
+ 
+

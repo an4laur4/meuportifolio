@@ -1,0 +1,24 @@
+.projeto h1{
+    text-align: center;
+}
+
+.lista{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 1.5rem;
+    margin-block: 1rem;
+}
+
+
+
+.projetoh1{
+    background-color: #553f24;
+    color: white;
+    border-radius: 54px;
+    margin: 42px;
+    text-align: center;
+    max-width: 100%;
+} 

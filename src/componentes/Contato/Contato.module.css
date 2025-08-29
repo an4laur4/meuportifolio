@@ -1,0 +1,50 @@
+.contato{
+    background-color: #553f24;
+    color: white;
+    border-radius: 54px;
+    margin: 42px;
+    text-align: center;
+    max-width: 100%;
+
+} 
+
+    
+.contatocontainer {
+  background-color: rgb(225, 215, 215);
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 40px auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+ 
+.contatocontainer h2 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 2.5rem;
+    color: #5C4033;
+    margin-bottom: 30px;
+}
+ 
+  .contatoitens {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+ 
+  .contatoitem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Cinzel', serif;
+    color: #8B5E3C;
+    font-size: 1.2rem;
+  }
+ 
+  .contatoitem svg {
+    font-size: 2rem;
+    margin-bottom: 8px;
+    color: #5C4033;
+  }
+ 

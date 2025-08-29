@@ -1,0 +1,65 @@
+body{
+    font-family: 'Poppins';
+}
+
+.menuheader {
+    background-color:#553f24 ;
+    border-bottom: 1px solid #936b53; 
+    max-width: 100%;
+    border-radius: black;
+    padding-left: 79px; 
+}  
+
+ 
+.menucontainer {
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding: 20px 40px; 
+    margin: 20px; 
+
+} 
+
+
+.menunav {
+    display: flex;
+    justify-content: center;
+    gap: 80px; 
+    max-width: 100%;
+
+}
+
+
+.menunav a {
+    /* position: relative; */
+    color: #c49f89;
+    font-weight: 500;
+    font-size: 1.05rem;
+    padding: 8px 0;
+    text-decoration: none;
+
+}
+  
+.menunav a:hover::after {
+    /* position: absolute; */
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+}
+  
+.menunav a:hover {
+    border-radius: 95px;
+    background-color: #936b53; 
+}
+
+  
+.menunav a:hover:after {
+    background-color: #936b53;
+}
+  
+  
+
+  
+  
+  
+  
